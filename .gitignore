@@ -1,0 +1,13 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.clas
+
+# Jupyter Notebook checkpoints & IPython
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Pytest & coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
