@@ -3,7 +3,7 @@
 
 ## **Description**
 
-An end-to-end air cargo telemetry, bottleneck diagnostics, and predictive risk analytics platform built on the Cargo 2000 Freight Tracking and Tracing** dataset (`3,942` cleaned shipments across `165` engineered features). The system combines modular Python data pipelines, DuckDB SQL analytical aggregations, Scikit-learn late-delivery risk modeling, and an interactive Streamlit + Plotly command center to pinpoint station dwell bottlenecks and prioritize high-risk cargo before SLA breaches occur.
+An end-to-end air cargo telemetry, bottleneck diagnostics, and predictive risk analytics platform built on the Cargo 2000 Freight Tracking and Tracing dataset (`3,942` cleaned shipments across `165` engineered features). The system combines modular Python data pipelines, DuckDB SQL analytical aggregations, Scikit-learn late-delivery risk modeling, and an interactive Streamlit + Plotly command center to pinpoint station dwell bottlenecks and prioritize high-risk cargo before SLA breaches occur.
 
 ---
 
